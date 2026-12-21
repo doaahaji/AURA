@@ -1,0 +1,30 @@
+# secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# generated files and directories
+.longcat-source/
+outputs/
+*.log
+
+# Checkpoints
+/checkpoints/*.pt
+!/checkpoints/best.pt
+
+# system files
+.DS_Store
+Thumbs.db
